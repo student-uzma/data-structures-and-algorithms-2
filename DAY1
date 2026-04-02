@@ -1,0 +1,117 @@
+#math = 50
+#name = "UZMA"
+#print(id(math))
+#print(id(name))
+
+
+#math = 60
+#chemistry = 60
+#physics = 40
+#print(id(math))
+#print(id(chemistry))
+#print(id(physics))
+
+
+##add diagonal value
+##list=[{1,2,3}
+##      {4,5,6}
+##      {7,8,9}]
+
+
+## type casting
+##print(6+7)
+##print("3" + "5")
+##val1 = input("enter elememnt 1")
+##val2 = input("enter elememnt 2")
+##print(val1+val2)
+##
+##val1 = int(val1)
+##val2 = 
+##print()
+
+
+## int() used to convert to ineger
+##print(int(3.14)) #3
+##print(int(True)) #1
+##print(int(False)) #0
+##print(int("4.12"))
+
+## we cannot convert string name to int. we cannot convert complex value to int. we cannot convert floating point vlue string to float
+##print(float(True))
+##print(float(False))
+##print(float(3))
+##print(float(50+21))
+##print(float("4")) #print float name
+#we cannot convert complex value to float
+##
+##print(complex(3))
+##print(complex(12.5))
+##print(complex(True))
+##print(complex(False))
+##print(complex("5"))
+##print(complex("5.6")
+###print complex name
+##print(complex(5 , -3))
+##print(complex(True , False))
+
+
+##p1 = int(input("enter marks of p1 100"))
+##p1 = int(input("enter marks of p2 100"))
+##p1 = int(input("enter marks of p3 100"))
+##total = p1+p2+p3
+##percentage = total/3.0
+##print("percentage",percentage)
+##
+###calculate simple interest
+##principle_amount = float(input("enter loan maount"))
+##rate = int(input("enter rate of interest")
+##simple_interest = ("principle )
+
+
+##num = int(input("enter a number:"))
+##a = num%10
+##num = num
+##b = num % 10
+
+## solve for 123456 reversekkkk
+
+## logic building questions  control statements
+##write a prog to check
+##num = int(input("enter any one number:"))
+##if num > 0:
+##print("its positive number")
+##if num < 0:
+##print("its negative number")
+##if num == 0:
+##print("nuber is zero")
+
+##username = input("enter username:")
+##password = input("enter password: ")
+##if username == password 
+##print("logic successful")
+##else:
+##print("logic faled")
+
+
+##ascii value try example
+
+amount = int(input("enter amount:"))
+print("100 notes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
